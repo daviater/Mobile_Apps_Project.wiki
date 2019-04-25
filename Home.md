@@ -5,3 +5,14 @@ Instruction:
 2. Click on Event
 3. Buy tickets
 4. Return to app
+
+Plugins used:
+InAppBrowser
+
+Pages:
+HomePage,
+WebViewPage
+
+Providers:
+EventViewer
+
